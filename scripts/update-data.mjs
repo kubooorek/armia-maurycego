@@ -1332,7 +1332,7 @@ if (!firstRun && clan) {
       `-# Polski klan Clash of Clans · klan otwarty, wchodzisz od razu`,
       ``,
       `> 👥 Wolne miejsca: **${wolne}** (w klanie ${ile}/50)`,
-      `> ✅ Przyjmujemy od **TH8**, początkujący mile widziani`,
+      `> ✅ Przyjmujemy od **TH10**, początkujący mile widziani`,
       `> 🏰 Poziom klanu **${clan.clanLevel}** · ⚔️ CWL **${LIGA(clan.warLeague?.name)}** · 🏛️ Stolica **${LIGA(clan.capitalLeague?.name)}**`,
       clan.warWins != null ? `> 🏆 Wygrane wojny: **${clan.warWins}**${(clan.warWinStreak ?? 0) > 1 ? ` · seria **${clan.warWinStreak}** z rzędu 🔥` : ""}` : null,
       ``,
